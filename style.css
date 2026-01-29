@@ -1,0 +1,457 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #e0f2fe, #bae6fd);
+  min-height: 100vh;
+  color: #0f172a;
+}
+
+/* ===== Hero ===== */
+.hero {
+  padding: 48px 20px;
+  text-align: center;
+  background: linear-gradient(135deg, #1e3a8a, #2563eb);
+  color: #fff;
+  box-shadow: 0 20px 40px rgba(0,0,0,.25);
+}
+
+.hero h1 {
+  font-size: 2.6rem;
+}
+
+.hero p {
+  opacity: .9;
+  margin-top: 6px;
+}
+
+/* ===== Layout ===== */
+.container {
+  max-width: 900px;
+  margin: -40px auto 0;
+  padding: 20px;
+}
+
+/* ===== Card ===== */
+.card {
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(10px);
+  border-radius: 22px;
+  padding: 28px 32px;
+  margin-bottom: 26px;
+  box-shadow: 0 20px 45px rgb(15, 159, 255);
+  animation: fadeUp .6s ease;
+}
+
+.card h2 {
+  color: #ff2727a1;
+  margin-bottom: 14px;
+}
+
+/* ===== Highlight ===== */
+.hl {
+  background: linear-gradient(transparent 60%, #fde68a 60%);
+  font-weight: 700;
+}
+
+/* ===== List ===== */
+.list li {
+  list-style: none;
+  padding: 10px 14px;
+  margin-bottom: 10px;
+  background: #c2e07a;
+  border-radius: 12px;
+}
+
+/* ===== Grid ===== */
+.wave-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px,1fr));
+  gap: 14px;
+}
+
+.wave-item {
+  background: #f8fafc;
+  border-radius: 16px;
+  padding: 16px;
+  box-shadow: 0 8px 20px rgba(0,0,0,.08);
+  transition: .25s;
+}
+
+.wave-item:hover {
+  transform: translateY(-6px);
+}
+
+/* ===== Back ===== */
+.back-btn {
+  display: inline-block;
+  margin: 24px 0;
+  padding: 12px 22px;
+  border-radius: 999px;
+  background: linear-gradient(135deg,#02ff96,#5fff02);
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+/* ===== Footer ===== */
+.footer {
+  text-align: center;
+  padding: 24px;
+  color: #000000;
+}
+
+/* ===== Animation ===== */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+/* ===== Reset ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+
+/* ===== Body ===== */
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #e0f2fe, #bae6fd);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px 16px;
+  color: #0f172a;
+}
+
+/* ===== Main Container ===== */
+main {
+  width: 100%;
+  max-width: 900px;
+  background: #ffffff;
+  border-radius: 24px;
+  padding: 40px;
+  box-shadow: 0 25px 60px rgba(0,0,0,.15);
+  animation: fadeIn .6s ease;
+}
+
+/* ===== Title ===== */
+h1 {
+  font-size: 2.6rem;
+  color: #1e40af;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+h1::before {
+  content: "⚡";
+}
+
+/* ===== Subtitle ===== */
+.subtitle {
+  font-size: 1.1rem;
+  color: #475569;
+  margin-bottom: 30px;
+}
+
+/* ===== Section ===== */
+.section {
+  margin-bottom: 30px;
+}
+
+/* ===== Section Title ===== */
+.section h2 {
+  font-size: 1.6rem;
+  color: #0369a1;
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* ===== Links ===== */
+a {
+  display: inline-block;
+  margin-top: 8px;
+  font-size: 1.05rem;
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 600;
+  transition: .25s;
+}
+
+a:hover {
+  color: #0c4a6e;
+  transform: translateX(4px);
+}
+
+/* ===== Footer ===== */
+.footer {
+  margin-top: 40px;
+  padding-top: 20px;
+  border-top: 1px dashed #000000;
+  font-size: 0.95rem;
+  color: #475569;
+  text-align: center;
+}
+
+/* ===== Animation ===== */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ===== Mobile ===== */
+@media (max-width: 600px) {
+  main {
+    padding: 28px 20px;
+  }
+
+  h1 {
+    font-size: 2rem;
+  }
+
+  .section h2 {
+    font-size: 1.3rem;
+  }
+}
+/* ===== Hero ===== */
+.hero {
+  width: 100%;
+  max-width: 900px;
+  margin-bottom: 24px;
+  padding: 28px 36px;
+  background: linear-gradient(135deg, #8aa9ff, #5c75ff);
+  border-radius: 24px;
+  color: #fff;
+  box-shadow: 0 20px 40px rgba(0,0,0,.25);
+}
+
+.hero h1 {
+  font-size: 2.4rem;
+  margin-bottom: 6px;
+}
+
+.hero p {
+  font-size: 1.05rem;
+  opacity: .9;
+}
+
+/* ===== Card ===== */
+.card.quiz {
+  margin-bottom: 22px;
+  padding: 22px 26px;
+  border-radius: 18px;
+  background: #ffffff;
+  box-shadow: 0 10px 25px rgba(0,0,0,.08);
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.card.quiz:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 40px rgba(0,0,0,.12);
+}
+
+/* ===== Fieldset ===== */
+fieldset {
+  border: none;
+}
+
+legend {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #1e40af;
+  margin-bottom: 14px;
+}
+
+/* ===== Options ===== */
+label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+  padding: 10px 14px;
+  border-radius: 12px;
+  cursor: pointer;
+  background: #f8fafc;
+  transition: background .2s ease, transform .15s ease;
+}
+
+label:hover {
+  background: #e0f2fe;
+  transform: translateX(4px);
+}
+
+input[type="radio"] {
+  transform: scale(1.15);
+  accent-color: #2563eb;
+}
+
+/* ===== Submit Button ===== */
+.submit {
+  margin-top: 30px;
+  padding: 14px 36px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  border-radius: 999px;
+  border: none;
+  color: white;
+  background: linear-gradient(135deg, #2563eb, #1e40af);
+  box-shadow: 0 10px 25px rgba(0,0,0,.25);
+  cursor: pointer;
+  transition: all .3s ease;
+}
+
+.submit:hover {
+  transform: scale(1.05);
+  box-shadow: 0 18px 40px rgba(0,0,0,.35);
+}
+
+/* ===== Back Button ===== */
+.back-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 30px;
+  color: #2563eb;
+  font-weight: 600;
+  text-decoration: none;
+  transition: .25s;
+}
+
+.back-btn:hover {
+  transform: translateX(-6px);
+  color: #1e3a8a;
+}
+
+/* ===== Result ===== */
+#result {
+  margin-top: 26px;
+  padding: 20px;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  color: #e5e7eb;
+  text-align: center;
+  box-shadow: 0 16px 40px rgba(0,0,0,.3);
+}
+
+/* ===== Mobile ===== */
+@media (max-width: 600px) {
+  .hero {
+    padding: 22px 24px;
+  }
+
+  .hero h1 {
+    font-size: 2rem;
+  }
+
+  .card.quiz {
+    padding: 18px 20px;
+  }
+
+  label {
+    font-size: .95rem;
+  }
+  .content-card {
+  background: rgba(255,255,255,0.88);
+  backdrop-filter: blur(10px);
+  border-radius: 24px;
+  padding: 32px 36px;
+  box-shadow: 0 25px 50px rgba(0,0,0,.15);
+  animation: floatUp .7s ease;
+}
+@keyframes floatUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.content-card h2 {
+  font-size: 1.5rem;
+  color: #00ff2a;
+  margin-bottom: 14px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.content-card h2::before {
+  content: "📘";
+}
+.content-card ul {
+  margin-top: 10px;
+  padding-left: 0;
+}
+
+.content-card li {
+  list-style: none;
+  padding: 10px 14px;
+  margin-bottom: 10px;
+  background: #f0f9ff;
+  border-radius: 12px;
+  transition: .25s;
+}
+
+.content-card li:hover {
+  transform: translateX(6px);
+  background: #e0f2fe;
+}
+.hl {
+  background: linear-gradient(transparent 60%, #fde68a 60%);
+  font-weight: 700;
+}
+.wave-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px,1fr));
+  gap: 14px;
+  margin-top: 14px;
+}
+
+.wave-item {
+  background: #f8fafc;
+  border-radius: 16px;
+  padding: 16px;
+  box-shadow: 0 8px 20px rgba(0,0,0,.08);
+  transition: .25s;
+}
+
+.wave-item:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 30px rgba(0,0,0,.15);
+}
+
+.wave-item strong {
+  color: #ff0000;
+}
+.back-btn {
+  margin-top: 24px;
+  padding: 12px 22px;
+  border-radius: 999px;
+  background: linear-gradient(135deg,#2563eb,#1e40af);
+  color: #fff;
+  font-weight: 600;
+  box-shadow: 0 10px 25px rgba(0,0,0,.25);
+}
+
+.back-btn:hover {
+  transform: scale(1.05);
+}
+
+}
